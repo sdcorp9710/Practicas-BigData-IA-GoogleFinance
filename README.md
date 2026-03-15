@@ -14,7 +14,7 @@
 -	Practica2_IA_SeriesDeTiempo_6Series_Finanzas **.ipynb**
 -	Practica2_IA_SeriesDeTiempo_6Series_Finanzas **.html**
 
--   CSVs de Google Finance:
+#### CSVs de **Google Finance:**
 -   AAPL_daily **.csv**
 -   AMZN_daily **.csv**
 -   GOOGL_daily **.csv**
